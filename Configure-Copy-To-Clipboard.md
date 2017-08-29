@@ -30,7 +30,7 @@ On the opened screen, click find and click _Edit Copy Pattern_ (see, **Pic 2**).
 
 On the next screen, specify field settings. The settings are:
 
-* _URL_ - the URL to required resource. For GET request may contain GET parameters;
+* _Copy Pattern_ - the velocity template with variable $issue (Issue Java Object)pattern URL to required resource. For GET request may contain GET parameters;
 * _Basic Auth Username_ - username for basic access authentication if required;
 * _Basic Auth Password_ - password for basic access authentication if required;
 * _Request Type_ - HTTP request type (GET, POST);
