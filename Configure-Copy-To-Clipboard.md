@@ -30,20 +30,9 @@ On the opened screen, click find and click _Edit Copy Pattern_ (see, **Pic 2**).
 
 On the next screen, specify field settings. The settings are:
 
-* _Copy Pattern_ - the velocity template with variable $issue (Issue Java Object)pattern URL to required resource. For GET request may contain GET parameters;
-* _Basic Auth Username_ - username for basic access authentication if required;
-* _Basic Auth Password_ - password for basic access authentication if required;
-* _Request Type_ - HTTP request type (GET, POST);
-* _Request Data_ - body of HTTP Post request;
-* _XPath_ or _JSON Path_ - path for getting values.
-
-When required fields are configured, click _Done_ (see, **Pic 6**).
-<center><img src="v55.png"/></center>
-<center>Pic 6</center>
-
-Now again on _Configure Custom Field_ page you can specify default value for the field, just click to _Edit Default Value_ (see, **Pic 7**).
-<center><img src="v66.png"/></center>
-<center>Pic 7</center>
+* _Copy Pattern_ - the velocity template with variable $issue [Issue Java Object](https://docs.atlassian.com/jira/server/com/atlassian/jira/issue/Issue.html) (see, **Pic 3**). 
+<center><img src="copy_3.png"/></center>
+<center>Pic 3</center>
 
 **3.** Working with the fields.
 
