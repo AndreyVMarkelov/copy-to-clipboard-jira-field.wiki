@@ -36,19 +36,10 @@ On the next screen, specify field settings. The settings are:
 
 **3.** Working with the fields.
 
-On create and edit screens a _XML Request Custom Field_ looks like in the following picture (see, **Pic 8**).
-<center><img src="v77.png"/></center>
-<center>Pic 8</center>
+On view screen a _Copy To Clipboard_ looks like in the following picture (see, **Pic 4**).
+<center><img src="copy_4.png"/></center>
+<center>Pic 4</center>
 
-On a view screen a _XML Request Custom Field_ looks like in the following picture (see, **Pic 9**).
-<center><img src="v88.png"/></center>
-<center>Pic 9</center>
-
-**4.** Sample of settings for testing
-
-URL - [http://maps.googleapis.com/maps/api/geocode/xml?address=1600+Amphitheatre+Parkway,+Mountain+View,+CA&sensor=true](http://maps.googleapis.com/maps/api/geocode/xml?address=1600+Amphitheatre+Parkway,+Mountain+View,+CA&sensor=true);
-
-Request Type - GET;
-
-XPath - //GeocodeResponse/result/address_component/long_name/text().
-
+On a list view screen a _Copy To Clipboard_ looks like in the following picture (see, **Pic 5**).
+<center><img src="copy_5.png"/></center>
+<center>Pic 5</center>
