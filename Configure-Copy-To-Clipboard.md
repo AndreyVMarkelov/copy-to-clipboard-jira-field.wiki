@@ -13,7 +13,7 @@ Alternatively, you can start from the Atlassian Marketplace page of [Copy To Cli
 **1.** Create new _Copy To Clipboard_.
 
 In _Administration_ in section _Issues_, select _Custom Fields_ and click _Add Custom Field_. Select _Copy To Clipboard_ (see, **Pic 1**) and click _Next_.
-<center><img src="v99.png"/></center>
+<center><img src="copy_1.png"/></center>
 <center>Pic 1</center>
 
 On details page, provide list name and description. Also, please, make sure that searcher is set. Defaults are Any issue type and Global context. Click _Finish_.
@@ -25,7 +25,7 @@ On the next screen, associate list with one or all screens. Click _Update_.
 On the Custom Fields page, scroll down to your new custom field. On the right, click the drop-down and select _Configure_.
 
 On the opened screen, click find and click _Edit Copy Pattern_ (see, **Pic 2**).
-<center><img src="v44.png"/></center>
+<center><img src="copy_2.png"/></center>
 <center>Pic 2</center>
 
 On the next screen, specify field settings. The settings are:
