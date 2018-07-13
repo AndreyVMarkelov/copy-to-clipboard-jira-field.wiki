@@ -30,7 +30,10 @@ On the opened screen, click find and click _Edit Copy Pattern_ (see, **Pic 2**).
 
 On the next screen, specify field settings. The settings are:
 
-* _Copy Pattern_ - the velocity template with variable $issue [Issue Java Object](https://docs.atlassian.com/jira/server/com/atlassian/jira/issue/Issue.html) (see, **Pic 3**). 
+* _Copy Pattern_ - the velocity template with variables:
+1. $issue [Issue Java Object](https://docs.atlassian.com/jira/server/com/atlassian/jira/issue/Issue.html)
+2. $e []()
+See, **Pic 3**.
 <center><img src="copy_3.png"/></center>
 <center>Pic 3</center>
 
@@ -43,3 +46,13 @@ On view screen a _Copy To Clipboard_ looks like in the following picture (see, *
 On a list view screen a _Copy To Clipboard_ looks like in the following picture (see, **Pic 5**).
 <center><img src="copy_5.png"/></center>
 <center>Pic 5</center>
+
+**4.** Pattern examples:
+```
+$issue.key: $issue.summary
+```
+
+```
+#set($field = $customFieldManager.getCustomFieldObject("customfield_10001"))
+$issue.getCustomFieldValue($field)
+```
