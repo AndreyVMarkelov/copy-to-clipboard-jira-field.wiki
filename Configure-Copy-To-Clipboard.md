@@ -32,7 +32,7 @@ On the next screen, specify field settings. The settings are:
 
 * _Copy Pattern_ - the velocity template with variables:
 1. $issue [Issue Java Object](https://docs.atlassian.com/jira/server/com/atlassian/jira/issue/Issue.html)
-2. $e []()
+2. $customFieldManager [CustomFieldManager class](https://docs.atlassian.com/jira/server/com/atlassian/jira/issue/CustomFieldManager.html)
 See, **Pic 3**.
 <center><img src="copy_3.png"/></center>
 <center>Pic 3</center>
