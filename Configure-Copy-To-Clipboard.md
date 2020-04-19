@@ -50,16 +50,16 @@ On a list view screen a _Copy To Clipboard_ looks like in the following picture 
 **4.** Pattern examples:
 
 * Base pattern for commit:
-```
-$issue.key: $issue.summary
-```
+  ```
+  $issue.key: $issue.summary
+  ```
 
 * Copy with custom field value:
-```
-#set($field = $customFieldManager.getCustomFieldObject("customfield_10002"))
-#set($fieldval = $issue.getCustomFieldValue($field))
-$issue.key: $issue.summary (Field Value: $fieldval)
-```
+  ```
+  #set($field = $customFieldManager.getCustomFieldObject("customfield_10002"))
+  #set($fieldval = $issue.getCustomFieldValue($field))
+  $issue.key: $issue.summary (Field Value: $fieldval)
+  ```
 * Copy link
   ```
   $baseUrl/browse/$issue.key
