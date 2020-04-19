@@ -61,4 +61,6 @@ $issue.key: $issue.summary
 $issue.key: $issue.summary (Field Value: $fieldval)
 ```
 * Copy link
-$baseUrl/browse/$issue.key
+  ```
+  $baseUrl/browse/$issue.key
+  ```
