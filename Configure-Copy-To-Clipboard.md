@@ -1,4 +1,4 @@
-This plug-in contains field which renders as button clicking on which issue data copying to clipboard by some defined template.
+This plug-in contains field which is rendered as button. When user clicks the button issue data copying to clipboard by some defined template.
 
 **Features:**
 * _Copy To Clipboard_ is field which renders as button clicking on which issue data copying to clipboard by some defined template into custom field configuration.
